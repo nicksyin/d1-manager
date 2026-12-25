@@ -39,6 +39,7 @@ Some plugins (e.g. Semantic Query) require additional environment variables to b
 Also, there are some configuration options that can be set through environment variables.
 
 - `SHOW_INTERNAL_TABLES`: Show internal tables (`splite_*` and `d1_*`) in the UI.
+- `CF_ACCOUNT_ID` & `CF_API_TOKEN`: Optional read-only Cloudflare credentials (`Account Analytics: Read`) to display D1 daily and R2 monthly free-tier usage on the home page.
 
 #### Semantic Query
 

@@ -88,5 +88,23 @@
 	"select-database-from-above": "Select a database from the top-right corner",
 	"show-first-10-records": "show first 10 records in {table}",
 	"suggestion-will-appear-here": "Generated SQL will appear here",
-	"theme": "Theme"
+	"theme": "Theme",
+	"usage": {
+		"d1-note": "Resets daily at 00:00 UTC (no monthly limit on Free plan).",
+		"d1-read": "Rows Read",
+		"d1-title": "D1 Free Tier (Daily)",
+		"d1-write": "Rows Written",
+		"not-configured": "Set env vars in Cloudflare Pages to enable:",
+		"r2-class-a": "Class A Ops",
+		"r2-class-b": "Class B Ops",
+		"r2-note": "Monthly free tier (no daily limit); excess is billed pay-as-you-go.",
+		"r2-storage": "Peak Storage (vs 10 GB-mo)",
+		"r2-title": "R2 Free Tier (Monthly)",
+		"refresh": "Refresh",
+		"status-error": "Exceeded",
+		"status-success": "Within Free Tier",
+		"status-warning": "Near Limit",
+		"storage": "Storage",
+		"title": "Cloudflare Free-Tier Usage"
+	}
 }

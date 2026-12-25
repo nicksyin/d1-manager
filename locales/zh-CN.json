@@ -88,5 +88,23 @@
 	"select-database-from-above": "从右上角选择一个数据库",
 	"show-first-10-records": "显示 {table} 中的前 10 条记录",
 	"suggestion-will-appear-here": "生成的 SQL 会出现在这里",
-	"theme": "主题"
+	"theme": "主题",
+	"usage": {
+		"d1-note": "免费版每日 UTC 00:00 重置（无每月限额）。",
+		"d1-read": "今日读取行数",
+		"d1-title": "D1 免费限额（每日）",
+		"d1-write": "今日写入行数",
+		"not-configured": "在 Cloudflare Pages 配置以下环境变量启用：",
+		"r2-class-a": "Class A 操作",
+		"r2-class-b": "Class B 操作",
+		"r2-note": "按自然月计费（无每日限额），超出将自动按量扣费。",
+		"r2-storage": "本月峰值存储（对照 10 GB-mo）",
+		"r2-title": "R2 免费额度（每月）",
+		"refresh": "刷新",
+		"status-error": "已超限",
+		"status-success": "免费额度内",
+		"status-warning": "接近上限",
+		"storage": "总存储",
+		"title": "Cloudflare 免费额度监控"
+	}
 }

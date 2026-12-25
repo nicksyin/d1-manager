@@ -12,6 +12,8 @@ declare global {
 				SHOW_INTERNAL_TABLES?: string;
 				OPENAI_API_KEY?: string;
 				AI?: unknown;
+				CF_ACCOUNT_ID?: string;
+				CF_API_TOKEN?: string;
 			} & Record<string, Fetcher | string>;
 		}
 	}

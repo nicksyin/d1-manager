@@ -3,6 +3,7 @@
 	import { t, locales } from "svelte-i18n";
 	import { themeChange } from "theme-change";
 	import { get } from "$lib/storage";
+	import UsagePanel from "$lib/component/UsagePanel.svelte";
 	import { writable } from "svelte/store";
 
 	const themes = [
@@ -53,8 +54,9 @@
 	<meta name="description" content={$t("d1-manager.description")} />
 </svelte:head>
 
-<div class="flex h-full w-full items-center justify-center">
-	<div class="prose p-2">
+<div class="mx-auto flex w-full max-w-4xl flex-col gap-6 p-4">
+	<UsagePanel />
+	<div class="prose max-w-none p-2">
 		<h1>{$t("select-database-from-above")}</h1>
 		<p>
 			<a href="https://github.com/JacobLinCool/d1-manager" target="_blank" rel="noreferrer"
@@ -73,7 +75,7 @@
 				<span class="label-text">{$t("theme")}</span>
 			</label>
 			<select data-choose-theme id="theme-select" class="select-accent select">
-				{#each themes as theme}
+				{#each themes as theme (theme)}
 					<option value={theme}>{theme}</option>
 				{/each}
 			</select>
@@ -84,7 +86,7 @@
 				<span class="label-text">{$t("language")}</span>
 			</label>
 			<select id="language-select" class="select-accent select" bind:value={$lang}>
-				{#each $locales as lang}
+				{#each $locales as lang (lang)}
 					<option value={lang}>{$t(`lang.${lang}`)}</option>
 				{/each}
 			</select>
